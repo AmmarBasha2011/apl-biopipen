@@ -1,0 +1,20 @@
+{
+  "name": "biopipen",
+  "package": "biopipen",
+  "version": "1.0.0",
+  "title": "مكتبة biopipen للغة APL",
+  "description": "مكتبة biopipen للغة APL. كلمات عربية للغة APL تلف حزمة biopipen.",
+  "entry": "biopipen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biopipen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biopipen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biopipen"
+}
